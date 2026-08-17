@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_importcsvwithnoheaders",
+  "source_file": "importcsvwithnoheaders.sas",
+  "source_blob_sha": "734af108ef08f885eb92533167e1624d097741ca",
+  "source_commit": "19789a070445ecfda57e104cfcdfb7f8e3444b02",
+  "notes": "PROC IMPORT of shoes_no_header.csv (dbms=csv, getnames=no) into work.shoes, then PROC PRINT (obs=6). The runner uploads only script text, so the file= read was replaced with an equivalent inline DATALINES/DSD DATA step carrying the same 20-row sample used in t001, read into VAR1-VAR7 to reproduce PROC IMPORT's getnames=no auto-naming; the PROC PRINT step is unchanged from the original script."
+}

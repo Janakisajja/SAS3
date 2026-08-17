@@ -1,0 +1,12 @@
+
+  VAR1          VAR2         VAR3     VAR5      VAR6    VAR7  VAR4
+------  ------------  -----------  -------  --------  ------  ----
+Africa  Boot          Addis Ababa  $29,761  $191,821  $769      12
+Africa  Men's Casual  Addis Ababa  $67,242  $118,036  $2,284     4
+Asia    Boot          Bangkok      $1,996   $9,576    $80        1
+Asia    Men's Dress   Bangkok      $3,033   $20,831   $52        1
+Canada  Boot          Calgary      $17,720  $63,280   $472       8
+Canada  Men's Dress   Calgary      $12,775  $39,663   $353       1
+
+... 14 more observations (showing 6 of 20)
+

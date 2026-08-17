@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_importcsv",
+  "source_file": "importcsv.sas",
+  "source_blob_sha": "60f7b6b9a5090069136e705e185fc22da105ba9c",
+  "source_commit": "19789a070445ecfda57e104cfcdfb7f8e3444b02",
+  "notes": "PROC IMPORT of shoes.csv (dbms=csv, default getnames) into work.shoes, then PROC PRINT (obs=6). The runner uploads only script text, so the file= read was replaced with an equivalent inline DATALINES/DSD DATA step carrying a 20-row sample (2 rows per region, all 10 regions) drawn from the repo's own shoes.csv; column names, order, and the PROC PRINT step are unchanged from the original script."
+}
